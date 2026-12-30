@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0215-kth-largest-element-in-an-array](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/0215-kth-largest-element-in-an-array) |
+| [1046-last-stone-weight](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/1046-last-stone-weight) |
 ## Hash Table
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/0215-kth-largest-element-in-an-array) |
+| [1046-last-stone-weight](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
