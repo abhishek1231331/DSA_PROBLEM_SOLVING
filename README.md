@@ -77,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/0215-kth-largest-element-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/abhishek1231331/DSA_PROBLEM_SOLVING/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
